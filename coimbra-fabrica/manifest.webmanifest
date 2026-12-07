@@ -1,0 +1,19 @@
+{
+  "name": "Coimbra Fàbrica · Compres",
+  "short_name": "Coimbra",
+  "lang": "ca",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f5f2",
+  "theme_color": "#153e35",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
